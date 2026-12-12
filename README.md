@@ -1,6 +1,6 @@
 # Craig Beck
 
-**Senior Software Engineer | Seattle, WA**
+**Senior Software Engineer | Front-end • Full-stack • AI engineering | Seattle, WA**
 
 Software engineer with 20+ years of experience modernizing front-end architectures and driving developer productivity through pragmatic migrations and tooling. Expert in JavaScript/TypeScript, React, Node.js, and build tooling — with a track record of migrating legacy frameworks, introducing dependency-injection layers, and converting large codebases to TypeScript to cut maintenance overhead.
 
