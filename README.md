@@ -4,7 +4,7 @@
 
 Software engineer with 20+ years of experience modernizing front-end architectures and driving developer productivity through pragmatic migrations and tooling. Expert in JavaScript/TypeScript, React, Node.js, and build tooling — with a track record of migrating legacy frameworks, introducing dependency-injection layers, and converting large codebases to TypeScript to cut maintenance overhead.
 
-Currently available. Recently: full-stack feature work on e-commerce checkout at Lululemon (React, TypeScript, GraphQL), and Angular v1 → React migration at Qualtrics with an AI-assisted workflow that cut per-component migration time in half. Active interests in AI engineering and agentic coding.
+Currently available. Recently: full-stack feature work on e-commerce checkout at Lululemon (React, TypeScript, GraphQL), and Angular v1 → React migration at Qualtrics with an AI-assisted workflow that cut per-component migration time in half. Actively seeking new position in AI engineering.
 
 ## What I have done
 
@@ -23,6 +23,6 @@ JavaScript, TypeScript, React, Node.js, GraphQL, Webpack, Hapi.js, REST APIs, Po
 
 ## Links
 
-- [Website & resume](https://craigbeck.io/resume)
+- [Website & resume](https://craigbeck.lab67.me/resume)
 - [LinkedIn](https://www.linkedin.com/in/craig-beck-software-engineer/)
 - [GitHub](https://github.com/craigbeck)
