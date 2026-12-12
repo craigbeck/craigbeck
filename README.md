@@ -23,6 +23,7 @@ JavaScript, TypeScript, React, Node.js, GraphQL, Webpack, Hapi.js, REST APIs, Po
 
 ## Links
 
-- [Website & resume](https://craigbeck.lab67.me/resume)
+- [Website](https://craigbeck.lab67.me)
+- [Resume](https://craigbeck.lab67.me/resume)
 - [LinkedIn](https://www.linkedin.com/in/craig-beck-software-engineer/)
 - [GitHub](https://github.com/craigbeck)
